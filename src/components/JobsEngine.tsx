@@ -329,6 +329,34 @@ function Body() {
         </div>
       </section>
 
+      <section id="psyverse-sovereign-funnel" className="border-t border-ink-100/10 bg-void-950 px-6 py-12 md:px-12">
+        <div className="mx-auto max-w-5xl rounded-2xl border border-ink-100/15 bg-white/[0.03] p-6 md:p-8">
+          <div className="label-mono text-ink-300 mb-2">
+            <T v={{ en: "Sovereign Infrastructure", zh: "主权数字底座" }} />
+          </div>
+          <h2 className="text-xl md:text-2xl font-bold text-ink-50 mb-2">
+            <T v={{ en: "Stop Losing $400+/mo on 12% Platform Fees", zh: "别再让 12% 平台抽成吞噬你的现金流" }} />
+          </h2>
+          <p className="text-sm text-ink-300 leading-relaxed mb-5">
+            <T v={{ en: "After 29 days testing 79 live tools across 180 runs, we open-sourced all 79 MCP/x402 APIs and bundled 77 self-hosted kits ($59 vs $1,663) plus the 180k-word Reality Sovereignty Digital OS ($29), so 100% margin stays yours.", zh: "经过 29 天 180 轮实测 79 款在线工具，所以我们将 79 个 MCP/x402 接口、77 套自托管源码包（$59 对比 $1,663）与 18 万字《现实主权》数字版（¥99 / $29）直接打包交付，利润 100% 归你。" }} />
+          </p>
+          <div className="grid sm:grid-cols-2 gap-3 mb-4">
+            <a href="https://psyverse.fun/pay?src=steve-jobs" target="_blank" rel="noopener noreferrer" className="block rounded-xl border border-white/20 p-4 hover:border-white/50 transition-colors">
+              <div className="font-mono text-[10px] uppercase tracking-wider opacity-70"><T v={{ en: "FLAGSHIP TREATISE · $29 / ¥99", zh: "旗舰著作 · ¥99 / $29" }} /></div>
+              <div className="text-sm md:text-base font-semibold text-ink-50 mt-1"><T v={{ en: "Reality Sovereignty Digital Edition →", zh: "《现实主权》五卷本数字自贩机 →" }} /></div>
+            </a>
+            <a href="https://sovereign-ai.psyverse.fun/?src=steve-jobs" target="_blank" rel="noopener noreferrer" className="block rounded-xl border border-white/20 p-4 hover:border-white/50 transition-colors">
+              <div className="font-mono text-[10px] uppercase tracking-wider opacity-70"><T v={{ en: "PRODUCTION BUNDLE · $59 VS $1,663", zh: "生产源码合辑 · $59 对比 $1,663" }} /></div>
+              <div className="text-sm md:text-base font-semibold text-ink-50 mt-1"><T v={{ en: "Sovereign AI Hub (79 Tools · 77 Kits) →", zh: "Sovereign AI Hub（79 工具 · 77 源码包）→" }} /></div>
+            </a>
+          </div>
+          <div className="flex flex-wrap gap-5 font-mono text-xs text-ink-300">
+            <a href="https://ai-for-money.psyverse.fun/?src=steve-jobs" target="_blank" rel="noopener noreferrer" className="hover:text-ink-50 underline underline-offset-4"><T v={{ en: "AI for Money Playbooks ↗", zh: "AI 搞钱实战配方库 ↗" }} /></a>
+            <a href="https://psyverse.fun/payment?src=steve-jobs" target="_blank" rel="noopener noreferrer" className="hover:text-ink-50 underline underline-offset-4"><T v={{ en: "Official Settlement (WeChat · Alipay · USDC · PayPal) ↗", zh: "官方收款通道（微信 · 支付宝 · USDC · PayPal）↗" }} /></a>
+          </div>
+        </div>
+      </section>
+
       <footer className="border-t border-ink-100/10 bg-void-950 px-6 py-16 md:px-12">
         <div className="mx-auto grid max-w-7xl grid-cols-1 gap-12 md:grid-cols-3">
           <div>
